@@ -6,28 +6,28 @@
 ![MachineLearning](https://img.shields.io/badge/AI-ML-green)  
 ![Status](https://img.shields.io/badge/Status-Prototype-success)  
 
-## 📌 Overview  
+##  Overview  
 This project is an **IoT + ML-based fuel theft detection and monitoring system** built using **Raspberry Pi 5, fuel-level sensors, MariaDB, and Machine Learning**.  
 It continuously monitors vehicle fuel levels, detects abnormal drops, triggers on-site alarms, sends **real-time alerts to a mobile app**, and stores all data in MariaDB for analysis.  
 Using ML, it predicts consumption patterns, detects anomalies, and provides **fuel analytics dashboards** for smarter decision-making.  
 
-## 🎯 Objective  
+##  Objective  
 To develop an **affordable, scalable, and intelligent solution** that prevents fuel theft, improves fuel management, and reduces financial losses for individuals, transport operators, and logistics companies.  
 
-## ✨ Features  
-- 📊 Real-time fuel monitoring with sensors  
-- 🚨 Theft/leakage detection with threshold + ML anomaly detection  
-- 🔔 On-site alarm + real-time mobile alerts  
-- 🗄️ Data storage & analytics using MariaDB  
-- 🤖 Machine Learning for predictive fuel consumption & anomaly detection  
-- 📱 Dashboard with fuel usage trends and theft history  
+##  Features  
+-  Real-time fuel monitoring with sensors  
+-  Theft/leakage detection with threshold + ML anomaly detection  
+-  On-site alarm + real-time mobile alerts  
+-  Data storage & analytics using MariaDB  
+-  Machine Learning for predictive fuel consumption & anomaly detection  
+-  Dashboard with fuel usage trends and theft history  
 
-## 🛠️ Tech Stack  
+## Tech Stack  
 **Hardware:** Raspberry Pi 5, Fuel-Level Sensor (Ultrasonic/Float), Buzzer  
 **Software:** Python, MariaDB, Machine Learning (scikit-learn / TensorFlow), Flask/React for dashboard, Firebase (optional hybrid)  
 **Database:** MariaDB (local / SkySQL for cloud scaling)  
 
-## ⚙️ Requirements  
+##  Requirements  
 
 ### Hardware  
 - Raspberry Pi 5  
